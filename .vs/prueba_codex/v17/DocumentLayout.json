@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UPT\\2025\\Programacion II\\prueba_codex\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16AB7690-5E02-4D17-AA01-EB1A43233724}|prueba_codex\\prueba_codex.csproj|d:\\upt\\2025\\programacion ii\\prueba_codex\\prueba_codex\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{16AB7690-5E02-4D17-AA01-EB1A43233724}|prueba_codex\\prueba_codex.csproj|solutionrelative:prueba_codex\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\UPT\\2025\\Programacion II\\prueba_codex\\prueba_codex\\Form1.cs",
+              "RelativeDocumentMoniker": "prueba_codex\\Form1.cs",
+              "ToolTip": "D:\\UPT\\2025\\Programacion II\\prueba_codex\\prueba_codex\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "prueba_codex\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T04:17:21.543Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
